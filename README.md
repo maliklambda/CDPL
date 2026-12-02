@@ -1,6 +1,9 @@
 # CDPL
 Character DisPLay Program.
 
+[Demo Video](./static/demo.webm)
+
+
 ## How To
 Use `$ python3 main.py` to run the program. You should see a window pop up. At this point, you can start typing.
 
