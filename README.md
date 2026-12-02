@@ -13,12 +13,20 @@ After that, you need to generate the correct bitmap, which is done with `$ cd bi
 
 ## Examples
 
+Here are some examples of CDPL in actions.
+<br>
+
 ![Base example displaying a hello world message](./static/base_example.png "Base Example")
+
+
+Characters can have any custom bitmap. 
+Using piskelapp, you can draw a 12x12 bitmap and use it in the program.
+<br>
 
 ![Drawing custom bitmaps using piskelapp](./static/drawing.png "Drawing Custom Bitmaps")
 
-Characters can have any custom bitmap. 
 For example, you could turn a capital y into a heart, or a capital u into a smiley face.
+<br>
 ![Example displaying custom bitmap characters](./static/custom_chars.png "Custom Characters Example")
 
 
