@@ -11,4 +11,14 @@ You can go to [piskellapp](https://www.piskelapp.com/p/create/sprite/) and creat
 Click on the right side to export the sprite as a C-File. Make sure you give the file the expected name and save it in the `bitmaps/input/` folder.
 After that, you need to generate the correct bitmap, which is done with `$ cd bitmaps; python3 generate_char_maps.py`.
 
+## Examples
+
+![Base example displaying a hello world message](./static/base_example.png "Base Example")
+
+![Drawing custom bitmaps using piskelapp](./static/drawing.png "Drawing Custom Bitmaps")
+
+Characters can have any custom bitmap. 
+For example, you could turn a capital y into a heart, or a capital u into a smiley face.
+![Example displaying custom bitmap characters](./static/custom_chars.png "Custom Characters Example")
+
 

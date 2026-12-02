@@ -13,7 +13,7 @@ def init_window(width: int, height: int, scale: int):
         sys.exit(1)
 
     window = sdl2.SDL_CreateWindow(
-        b"My SDL2 Window",
+        b"Character Display (CDPL)",
         sdl2.SDL_WINDOWPOS_CENTERED,
         sdl2.SDL_WINDOWPOS_CENTERED,
         height*scale,
