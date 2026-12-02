@@ -1,7 +1,7 @@
 # CDPL
 Character DisPLay Program.
 
-[Demo Video](https://github.com/maliklambda/CDPL/blob/master/static/demo.webm)
+[Demo Video](./static/demo.gif)
 
 
 ## How To
