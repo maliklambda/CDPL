@@ -1,7 +1,7 @@
 # CDPL
 Character DisPLay Program.
 
-[Demo Video](./static/demo.gif)
+![Demo Video](./static/demo.gif)
 
 
 ## How To
